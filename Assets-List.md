@@ -1,206 +1,135 @@
 # Visual Assets
 
-### 1. Player
+### 
 
-| Player (Rat) (Animated) | |
-| ---   | --- |
-| Description | The player is a rat lost in the sewers looking for its stolen cheese. There are multiple animations for the rat, detailed below. |
-| Format | PNG RBGA |
-| Comments | Animations include: idle, walking-down, walking-up, walking-left, walking-right, attacking-down, attacking-up, attacking-left, attacking-right. It will be 32x32 resolution. |
-| Concept Art | <img width="384" height="285" alt="IMG_1699" src="https://github.com/user-attachments/assets/14a855b6-2781-4063-980a-b440096b5893" /> |
-
-### 2. In-Maze Enemy
-
-| In-Maze Enemy (TBD) (Animated) |    |
-| ---   | --- |
-| Description | The enemy is an entity inside of the maze that tracks the player and attacks them. |
-| Format | PNG RBGA |
-| Comments | Animation include: walking-down, walking-up, walking-left, walking-right, attacking-down, attacking-up, attacking-left, attacking-right. It will be 32x32 resolution. | |
-| Concept Art | <img width="390" height="192" alt="Untitled_Artwork (1)" src="https://github.com/user-attachments/assets/869f5430-a667-406a-b8aa-d1746f21f0c2" /> |
-
-
-
-### 3. Above-Maze Enemy
-
-| Above-Maze Enemy (Bat) (Animated) |    |
-| ---   | --- |
-| Description | The bat is an entity that flies above the maze at a random angle in a random direction. |
-| Format | PNG RBGA |
-| Comments | Animations include: Flap-up, Flap-down. It will be 32x32 resolution. |
-| Concept Art | <img width="390" height="192" alt="Untitled_Artwork (2)" src="https://github.com/user-attachments/assets/0d7f19f5-aa05-47f6-a814-d79529783dde" /> |
-
-
-### 4. Power-Up
-
-| Power-up (Static) |    |
-| ---   | --- |
-| Description | Power-ups are found within the maze and when touched by the rat, the rat receives some kind of buff to its attack. |
-| Format | PNG RBGA |
-| Comments | May float up and down. It will be 32x32 resolution. |
-
-### 5. Wall Tile
-
-| Wall Tile (Static) |    |
-| ---   | --- |
-| Description | The wall tile is what makes up the walls of the maze. Players and enemies cannot walk through/over walls. |
-| Format | PNG RBGA |
-| Comments | It will be 32x32 resolution. |
-
-### 6. Floor Tile
-
-| Floor Tile (Static) |    |
-| ---   | --- |
-| Description | The floor tile is what makes up the floors of the maze. Players and enemies walk on the floor tiles. |
-| Format | PNG RBGA |
-| Comments | It will be 32x32 resolution. |
-
-### 7. Main Menu Background
-
-| Main Menu Bg (Animated) |    |
-| ---   | --- |
-| Description | This will be the background for the main menu. It features a sewer background with the rat, and button on top. |
-| Format | PNG RBGA |
-| Comments | It will need to be at least 1920 x 1080 resolution and animated in the Game Engine. |
-| Concept Art |  |
-
-### 8. Game Over Background
-
-| Game Over Bg (Static) |    |
-| ---   | --- |
-| Description | This will be the background for the game over screen. |
-| Format | PNG RBGA |
-| Comments | N/A |
-
-### 9. Settings Background
-
-| Settings Bg (Static) |    |
-| ---   | --- |
-| Description | This will be the background for the settings screen. |
-| Format | PNG RBGA |
-| Comments | N/A |
-
-### 10. Pause Background
-
-| Pause Bg (Static) |    |
-| ---   | --- |
-| Description | This is the background of the pause menu. |
-| Format | PNG RBGA |
-| Comments | N/A |
-
-### 11. Level Background
-
-| Level Bg (Static) |    |
-| ---   | --- |
-| Description | This will be the background underneath the maze tiles. |
-| Format | PNG RBGA |
-| Comments | N/A |
-
-### 12. Win Screen Background
-
-| Win Screen Bg (Static) |    |
-| ---   | --- |
-| Description | This will be the background of the win screen. |
-| Format | PNG RBGA |
-| Comments | N/A |
-
-### 13. Lose Screen Background
-
-| Lose Screen Bg (Static) |    |
-| ---   | --- |
-| Description | This will be the background of the lose screen. |
-| Format | PNG RBGA |
-| Comments | N/A |
-
-### 14. Font
-
-| Font (Static) |    |
-| ---   | --- |
-| Description | This will be the standard font used throughout the game which will be provided by Godot. |
-| Format | Font |
-| Comments | N/A |
-
-# Audio Assets
-
-### 1. Main Theme
-
-| Main Theme | |
+| Food Truck Interior | |
 | --- | --- |
-| Description | This will be the music that plays during the main menu. |
-| Type | Music |
-| Format | MP3, 48.0 kHz, 24-bit, 192kbps |
-| Comments | A simple loop that focus on a deep, repeating bassline |
+| Description | The main environment where the player prepares burgers. It has walls, floor, windows, etc. |
+| Format | 3D Model |
+| Comments | retro themed |
 
-### 2. Level Theme
+### Food Preparation Counter
 
-| Level Theme | |
+| Preparation Counter | |
 | --- | --- |
-| Description | This will be the music that plays during the levels. |
-| Type | Music |
-| Format | MP3, 48.0 kHz, 24-bit, 192kbps |
-| Comments | A fast-paced song to encourage the player to finish the level quickly |
+| Description | Counter where player with assemble the burgers |
+| Format | 3D Model |
+| Comments |  |
 
-### 3. Game Over
+### Trash Can
 
-| Game Over | |
+| Trash Can | |
 | --- | --- |
-| Description | This will be the music that plays when you lose all 3 lives. |
-| Type | Music |
-| Format | MP3, 48.0 kHz, 24-bit, 192kbps |
-| Comments | A short, defeated sounding fanfare |
+| Description | Used to dispose of incorrect or unwanted burgers. |
+| Format | 3D Model |
+| Comments | Should be interactable if the player can throw away completed burgers. |
 
-### 4. Win Theme
+Ingredient Containers
 
-| Win Theme | |
+| Ingredient Containers | |
 | --- | --- |
-| Description | This will be the music that plays when you beat the game. |
-| Type | Music |
-| Format | MP3, 48.0 kHz, 24-bit, 192kbps |
-| Comments | A quick loop with an over-the-top sound to make it feel grander |
+| Description | Containers used to hold the burger ingredients. |
+| Format | 3D Model |
+| Comments | |
 
-### 5. Power-Up
 
-| Power-Up | |
+# Burger Ingredients
+
+### 1. Burger Bun
+
+| Burger Bun| |
 | --- | --- |
-| Description | This will play when the player obtains a power-up. |
-| Type | SFX |
-| Format | MP3, 44.1 kHz, 24-bit, 128kbps |
-| Comments | A quick and bright noise |
+| Description | The top and bottom portions of the bun used to assemble burgers. |
+| Format | 3D Model |
+| Comments | |
 
-### 6. Damage
+### 2. Burger Patty
 
-| Damage | |
+| Burger Patty | |
 | --- | --- |
-| Description | This will play when the player takes damage. |
-| Type | SFX |
-| Format | MP3, 44.1 kHz, 24-bit, 128kbps |
-| Comments | A quick, harsh noise |
+| Description | The meat patty used in burgers. |
+| Format | 3D Model |
+| Comments ||
 
-### 7. Beat Level
+### 3. Cheese
 
-| Beat Level | |
+| Cheese | |
 | --- | --- |
-| Description | This will play when the player reaches the end of a level. |
-| Type | SFX |
-| Format | MP3, 44.1 kHz, 24-bit, 128kbps |
-| Comments | Short and cheery sound |
+| Description | A slice of cheese (burger topping) |
+| Format | 3D Model |
+| Comments | |
 
-### 8. Enemy Defeated
+### 4. Lettuce
 
-| Enemy Defeated | |
+| Lettuce | |
 | --- | --- |
-| Description | This will play when an enemy is defeated. |
-| Type | SFX |
-| Format | MP3, 44.1 kHz, 24-bit, 128kbps |
-| Comments | A low, fizzling sound |
+| Description | Lettuce used as a burger topping. |
+| Format | 3D Model |
+| Comments | |
 
-### 9. Attack
+### 5. Tomato
 
-| Attack | |
+| Tomato  | |
 | --- | --- |
-| Description | This will play when the player uses an attack. |
-| Type | SFX |
-| Format | MP3, 44.1 kHz, 24-bit, 128kbps |
-| Comments | Quick and sharp sound |
+| Description | Tomato slices (burger topping) |
+| Format | 3D Model |
+| Comments |  |
+
+### 6. Onion
+
+| Onion (Static) | |
+| --- | --- |
+| Description | cut onions onion (burger topping) |
+| Format | 3D Model |
+| Comments | |
+
+### 7. Pickle
+
+| Pickle  | |
+| --- | --- |
+| Description | Pickle slices (burger topping) |
+| Format | 3D Model |
+| Comments |  |
+
+### 8. Bacon
+
+| Bacon | |
+| --- | --- |
+| Description | Bacon (burger topping) |
+| Format | 3D Model |
+| Comments |  |
+
+### 9. Ketchup
+
+| Ketchup | |
+| --- | --- |
+| Description | Ketchup used as a condiment on burgers. |
+| Format | 3D Model / Texture |
+| Comments |  |
+
+### 10. Mustard
+
+| Mustard  | |
+| --- | --- |
+| Description | Mustard used as a condiment. |
+| Format | 3D Model / Texture |
+| Comments |  |
+
+### 11. Mayonnaise
+
+| Mayonnaise | |
+| --- | --- |
+| Description | Mayonnaise used as a condiment on burgers. |
+| Format | 3D Model / Texture |
+| Comments ||
+
+### Plate / Serving Tray
+
+| Plate / Serving Tray (Static) | |
+| --- | --- |
+| Description | user will put burger on some kind of tray to signify it's completion, and for grading |
+| Format | 3D Model |
+| Comments | Hopefully the plate will get all objects ontop of it, and grade based on what the customer asked |
 
 ### 10. Footsteps
 

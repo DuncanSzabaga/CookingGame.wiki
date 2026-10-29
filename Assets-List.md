@@ -1,33 +1,3 @@
-## Contents
-[Visual Assets](#visual-assets)
-1. [Player](#1-player)
-2. [In-Maze Enemy](#2-in-maze-enemy)
-3. [Above-Maze Enemy](#3-above-maze-enemy)
-4. [Power-Up](#4-power-up)
-5. [Wall Tile](#5-wall-tile)
-6. [Floor Tile](#6-floor-tile)
-7. [Main Menu Background](#7-main-menu-background)
-8. [Game Over Background](#8-game-over-background)
-9. [Settings Background](#9-settings-background)
-10. [Pause Background](#10-pause-background)
-11. [Level Background](#11-level-background)
-12. [Win Screen Background](#12-win-screen-background)
-13. [Lose Screen Background](#13-lose-screen-background)
-14. [Font](#14-font)
-
-[Audio Assets](#audio-assets)
-1. [Main Theme](#1-main-theme)
-2. [Level Theme](#2-level-theme)
-3. [Game Over](#3-game-over)
-4. [Win Theme](#4-win-theme)
-5. [Power-Up](#5-power-up)
-6. [Damage](#6-damage)
-7. [Beat Level](#7-beat-level)
-8. [Enemy Defeated](#8-enemy-defeated)
-9. [Attack](#9-attack)
-10. [Footsteps](#10-footsteps)
-
-
 # Visual Assets
 
 ### 1. Player

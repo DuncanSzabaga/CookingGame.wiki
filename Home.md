@@ -27,6 +27,3 @@ Contents
 * [Assets List](https://github.com/DuncanSzabaga/CookingGame/wiki/Assets-List)
 * [Tasks List](https://github.com/DuncanSzabaga/CookingGame/wiki/Tasks-List)
 
-<p align="center">
-<img width="64" height="64" alt="IMG_1702" src="https://github.com/user-attachments/assets/224b22ca-4e75-4d7a-be0e-8563a577b788" /> <img width="64" height="64" alt="IMG_1702" src="https://github.com/user-attachments/assets/224b22ca-4e75-4d7a-be0e-8563a577b788" /> <img width="64" height="64" alt="IMG_1702" src="https://github.com/user-attachments/assets/224b22ca-4e75-4d7a-be0e-8563a577b788" />
-</p>

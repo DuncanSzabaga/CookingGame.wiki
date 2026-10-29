@@ -20,12 +20,12 @@ Duncan Szabaga, Abbey Szala, and Lucille O'Shea
 Contents
 </h2>
 
-* [Game Overview](https://github.com/DuncanSzabaga/MazeGame/wiki/Game-Overview)
-* [Development Software & Components](https://github.com/DuncanSzabaga/MazeGame/wiki/Development-Software-&-Components)
-* [Scene & Object/Component Diagrams](https://github.com/DuncanSzabaga/MazeGame/wiki/Scene-&-Object-Component-Diagrams)
-* [Game Object & Components List](https://github.com/DuncanSzabaga/MazeGame/wiki/Game-Object-&-Components-List)
-* [Assets List](https://github.com/DuncanSzabaga/MazeGame/wiki/Assets-List)
-* [Tasks List](https://github.com/DuncanSzabaga/MazeGame/wiki/Tasks-List)
+* [Game Overview](https://github.com/DuncanSzabaga/CookingGame/wiki/Game-Overview)
+* [Development Software & Components](https://github.com/DuncanSzabaga/CookingGame/wiki/Development-Software-&-Components)
+* [Scene & Object/Component Diagrams](https://github.com/DuncanSzabaga/CookingGame/wiki/Scene-&-Object-Component-Diagrams)
+* [Game Object & Components List](https://github.com/DuncanSzabaga/CookingGame/wiki/Game-Object-&-Components-List)
+* [Assets List](https://github.com/DuncanSzabaga/CookingGame/wiki/Assets-List)
+* [Tasks List](https://github.com/DuncanSzabaga/CookingGame/wiki/Tasks-List)
 
 <p align="center">
 <img width="64" height="64" alt="IMG_1702" src="https://github.com/user-attachments/assets/224b22ca-4e75-4d7a-be0e-8563a577b788" /> <img width="64" height="64" alt="IMG_1702" src="https://github.com/user-attachments/assets/224b22ca-4e75-4d7a-be0e-8563a577b788" /> <img width="64" height="64" alt="IMG_1702" src="https://github.com/user-attachments/assets/224b22ca-4e75-4d7a-be0e-8563a577b788" />

@@ -1,17 +1,18 @@
 # Description and Main Features
-**Sewer Scurry** is a maze-based puzzle game. You play as a rat searching for its stolen cheese in a complicated sewer-system. While navigating the tunnels, you’ll come across enemies within the maze, which you can attempt to battle, or turn around and flee. You’ll also have to avoid enemies which fly above the maze. Along the way, you’ll find power-ups which will amplify your combat abilities.
+**Food Truck Frenzy** is a fast-paced time-management and cooking simulation game. You play as the new hire prepping and serving burgers to impatient customers. Take orders, cook burgers, and serve them in a timely manner. The order demands and customer count increases the further you make it.
 Some of the main features include:
-1. Puzzle mazes you must navigate through
-2. Combat to defeat enemies
-3. Power-ups to improve combat skills
+1. Managing multiple orders at the same time
+2. Creating different burger combinations
+3. Following orders correctly within a time limit
 
 ## Genre and Related Games
-Sewer Scurry is a **maze-based puzzle game**, with some action elements.
-Some related games include:
-1. Pac-Man
-2. Super Bomberman
-3. Snail Maze (Sega)
+Food Truck Frenzy is a **time-management and cooking simulation game.**
 
-| <img width="344" height="459" alt="200518114838-05-pac-man-40" src="https://github.com/user-attachments/assets/95cf35b1-5b1d-4fb5-96a9-29edc92b1edc" align="center"/> | <img width="430" height="242" alt="sbm1_2" src="https://github.com/user-attachments/assets/c59beb82-4a2b-4f98-b492-7c38d5b1f5fe" align="center" /> | <img width="430" height="379" alt="babe8c03-c03d-4ac2-9e48-9d09f15b1556" src="https://github.com/user-attachments/assets/057c1789-bfa9-481b-82ea-d24c68105db4" align="center"/> |
+Some related games include:
+1. Papa's Burgeria
+2. Overcooked
+3. Good Pizza Great Pizza
+
+| <img width="441" height="329" alt="image" src="https://github.com/user-attachments/assets/67ade302-b0b9-405a-a6a9-a867a4575460" /> | <img width="413" height="207" alt="image" src="https://github.com/user-attachments/assets/ad3c0c8b-8e93-4eb4-909a-ada91194f057" /> | <img width="430" height="242" alt="image" src="https://github.com/user-attachments/assets/c2538943-edb3-4140-bf52-59e943237ee4" /> |
 |:---:|:---:|:---:|
-| Pac-Man | Super Bomberman | Snail Maze |
+| Papa's Burgeria | Overcooked | Good Pizza Great Pizza |

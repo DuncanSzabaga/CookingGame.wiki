@@ -131,11 +131,131 @@ Ingredient Containers
 | Format | 3D Model |
 | Comments | Hopefully the plate will get all objects ontop of it, and grade based on what the customer asked |
 
-### 10. Footsteps
+# Backgrounds
+### Main Menu Background
+
+| Main Menu Bg (Animated) |    |
+| ---   | --- |
+| Description | This will be the background for the main menu. It features the food truck |
+| Format | PNG RBGA |
+| Comments | It will need to be at least 1920 x 1080 resolution and animated in the Game Engine. |
+| Concept Art |  |
+
+### Game Over Background
+
+| Game Over Bg (Static) |    |
+| ---   | --- |
+| Description | This will be the background for the game over screen. |
+| Format | PNG RBGA |
+| Comments | if player doesn't satisfy the customers maybe the screen is that the truck has a "closed forever" |
+
+### Settings Background
+
+| Settings Bg (Static) |    |
+| ---   | --- |
+| Description | This will be the background for the settings screen. |
+| Format | PNG RBGA |
+| Comments | N/A |
+
+###  Pause Background
+
+| Pause Bg (Static) |    |
+| ---   | --- |
+| Description | This is the background of the pause menu. |
+| Format | PNG RBGA |
+| Comments | N/A |
+
+
+### Win Screen Background
+
+| Win Screen Bg (Static) |    |
+| ---   | --- |
+| Description | This will be the background of the win screen. |
+| Format | PNG RBGA |
+| Comments | Player satisfies all customers |
+
+# Audio Assets
+
+### Main Theme
+
+| Main Theme | |
+| --- | --- |
+| Description | This will be the music that plays during the main menu. |
+| Type | Music |
+| Format | MP3, 48.0 kHz, 24-bit, 192kbps|
+| Comments | |
+
+### Gameplay Theme
+
+| Gameplay Theme | |
+| --- | --- |
+| Description | music that plays while the player is working in the food truck. |
+| Type | Music |
+| Format | MP3, 48.0 kHz, 24-bit, 192kbps|
+| Comments | |
+
+###  Game Over
+
+| Game Over | |
+| --- | --- |
+| Description | music that plays when the player fails the game. |
+| Type | Music |
+| Format | MP3, 48.0 kHz, 24-bit, 192kbps|
+| Comments |  |
+
+### Win / Day Complete
+
+| Win / Day Complete | |
+| --- | --- |
+| Description | music that plays when the player successfully completes the day. |
+| Type | Music |
+| Format |MP3, 48.0 kHz, 24-bit, 192kbps |
+| Comments |  |
+
+
+### Ingredient Pickup
+
+| Ingredient Pickup | |
+| --- | --- |
+| Description | sound effect when picking up an ingredient |
+| Type | SFX |
+| Format |MP3, 48.0 kHz, 24-bit, 192kbps |
+| Comments ||
+
+### Ingredient Placement
+
+| Ingredient Placement | |
+| --- | --- |
+| Description | sound effect when an ingredient is placed somewhere |
+| Type | SFX |
+| Format |MP3, 48.0 kHz, 24-bit, 192kbps |
+| Comments | |
+
+### Trash
+
+| Trash | |
+| --- | --- |
+| Description | sound effect that players when player throws/discards something in the trash |
+| Type | SFX |
+| Format |MP3, 48.0 kHz, 24-bit, 192kbps |
+| Comments |  |
+
+### timer Warning
+
+| Timer Warning | |
+| --- | --- |
+| Description |sound alarming that time is running short |
+| Type | SFX |
+| Format | MP3, 48.0 kHz, 24-bit, 192kbps |
+| Comments | May become more frequent or noticeable as the timer gets closer to zero. |
+
+
+
+### Footsteps
 
 | Foot Steps | |
 | --- | --- |
-| Description | This will play every time the player moves tiles. |
+| Description | This will play every time the player around. |
 | Type | SFX |
 | Format | MP3, 44.1 kHz, 24-bit, 128kbps |
-| Comments | A quiet, fast, solid sound |
+| Comments | |

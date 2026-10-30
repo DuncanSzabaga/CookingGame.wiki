@@ -78,24 +78,27 @@ The prep station is where you put the burger together. First, left click on the 
 ***
 
 ### Rules
-The player controls one rat and begins each room with three health points. The rat loses one health point when it gets hit by an enemy, objects flying towards them, or any other damaging obstacles. When the rat loses all health points, it respawns at the beginning of the current room with full health, and the player is free to try again. 
+The player controls the cook. The player can move freely within the bounds of the food truck. When a station is selected, the player can no longer move freely around the truck and the camera is fixed. The player must take orders and complete them in a limited amount of time. The player is scored on how quickly and correctly they made each customers order. The player loses if the score is below a certain amount.
 
 ### Resources
-The player's main resources include: health, and power-ups. Health is how many hits the rat can take before respawning. Power-ups are used to strengthen any attack stats. 
+The player's main resources include: Food items and time.
+* Food items: The player starts the game with a small number of food items. As the player clears levels, the number of possible food items and combinations increases.
+* Time: Every order has a timer attached to it. The player must attempt to complete each order before its timer runs out or points will be lost.
 
 ### Objectives
-The main objective of the game is to reach the end of each maze level whilst avoiding and/or defeating enemies.
+The main objective of the game is to complete every order quickly and correctly.
 
 ### Boundaries
-The player must stay within the maze paths and cannot walk through walls or leave the playable area. Enemies that live inside the maze are also limited by the maze walls, while flying enemies can move above the maze and may attack from different directions. 
+The player cannot exit the truck. The player cannot access more than 1 station (prep, grill, orders) at the same time. The player is limited to the items they have unlocked. The player must complete every order to finish the level.
 
 ### Conflict
-The main conflict comes from surviving the sewer maze while searching for the cheese. Enemies patrol the maze, chase the rat when nearby, or attack from above. The player must decide whether to fight enemies, avoid them, or use a power-up. Taking damage reduces the rat’s limited health.
+The main conflict comes from the timers attached to each order. The game will start out easy with one or two simple orders, however as the game progresses, the player will receive many complicated orders that they must manage at the same time whist trying to beat each timer.
 
 ### Outcomes
-The player succeeds in a room by reaching its exit and continues to the next area of the sewer. 
-If the rat loses all three health points, the player respawns at the beginning of the current room with full health and can try again. 
-The game is completed when the rat reaches the final area and recovers its stolen cheese.
+The player succeeds with a perfect score if all orders and completed quickly and correctly.
+The player succeeds if most orders and completed quickly and correctly.
+The player fails if most orders are not completed before the timer runs out and/or most orders are incorrect.
+The game is complete once every level is completed successfully.
 
 ## Concept Menu and Interfaces
 
@@ -103,7 +106,8 @@ The game is completed when the rat reaches the final area and recovers its stole
 
 <img width="377" height="213" alt="image" src="https://github.com/user-attachments/assets/df9af12b-fe06-4e5d-905d-ff6ce174c137" />
 
-<img width="377" height="213" alt="image" src="https://github.com/user-attachments/assets/6bac5b30-9b38-4325-baf5-2348650f8524" />
+<img width="377" height="213" alt="win screen" src="https://github.com/user-attachments/assets/f71cd1a4-3cf3-42c3-965e-8fb9ee838749" />
+
 
 <img width="377" height="213" alt="image" src="https://github.com/user-attachments/assets/f5133ab4-08f5-4835-bed1-35737f2f3f46" />
 

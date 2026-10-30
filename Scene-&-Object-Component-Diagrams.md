@@ -1,7 +1,7 @@
 # Scene Diagram
 
 <p align="center">
-  <img width="600" alt="Keyboard controls" src="https://github.com/user-attachments/assets/8eac4d9f-59d4-4a10-b25a-0cc14b8faf1b" />
+<img width="1018" height="599" alt="image" src="https://github.com/user-attachments/assets/7c7d6387-25d6-41ad-9dd6-ca912fbf7c3e" />
 </p>
 
 <p align="center">

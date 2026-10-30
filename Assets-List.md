@@ -2,32 +2,32 @@
 
 ### Food Truck Interior
 
-| Food Truck Interior | |
+| Food Truck Interior (Static) | |
 | --- | --- |
 | Description | The main environment where the player prepares burgers. It has walls, floor, windows, etc. |
 | Format | 3D Model |
-| Comments | retro themed |
+| Comments | retro themed, contains order window, prep station, grill station, and trash can |
 
 ### Food Preparation Counter
 
-| Preparation Counter | |
+| Preparation Counter (Static) | |
 | --- | --- |
-| Description | Counter where player with assemble the burgers |
+| Description | Counter where player will assemble the burgers |
 | Format | 3D Model |
-| Comments |  |
+| Comments | Contains all food items besides patties. |
 
 ### Grill
 
-| Grill | |
+| Grill (Static) | |
 | --- | --- |
 | Description | Area where player cooks the burger patties |
 | Format | 3D Model |
-| Comments |  |
+| Comments | Area where play cooks patties |
 | Concept Art | <img width="316" height="316" alt="grill" src="https://github.com/user-attachments/assets/2ee5fb3b-ec1a-433d-b114-cff92b24df12" /> |
 
 ### Trash Can
 
-| Trash Can | |
+| Trash Can (Animated) | |
 | --- | --- |
 | Description | Used to dispose of incorrect or unwanted burgers. |
 | Format | 3D Model |
@@ -35,51 +35,51 @@
 
 ### Ingredient Containers
 
-| Ingredient Containers | |
+| Ingredient Containers (Static) | |
 | --- | --- |
 | Description | Containers used to hold the burger ingredients. |
 | Format | 3D Model |
-| Comments | |
+| Comments | Has item categories like cheeses, veggies, etc. |
 
 ### Spatula
 
-| Spatula | |
+| Spatula (Static) | |
 | --- | --- |
 | Description | Tool used by player to flip and assemble the burgers. |
 | Format | 3D Model |
-| Comments | |
+| Comments | Used by player to flip and assemble burgers |
 | Concept Art | <img width="316" height="316" alt="spatula" src="https://github.com/user-attachments/assets/2df31c0f-b9e6-4062-87a7-22cb348a6bf1" /> |
 
 # Burger Ingredients
 
 ### 1. Burger Bun
 
-| Burger Bun| |
+| Burger Bun (Static) | |
 | --- | --- |
 | Description | The top and bottom portions of the bun used to assemble burgers. |
 | Format | 3D Model |
-| Comments | |
+| Comments | Varieties: Plain, Seseme, Gluten-free |
 | Concept Art | <img width="316" height="316" alt="burger-bun" src="https://github.com/user-attachments/assets/3692f8ca-8580-4292-aa26-5efe16b53093" /> |
 
 ### 2. Burger Patty
 
-| Burger Patty | |
+| Burger Patty (Static) | |
 | --- | --- |
 | Description | The meat patty used in burgers. |
 | Format | 3D Model |
-| Comments ||
+| Comments | Varieties: Regular, vegan, chicken |
 
 ### 3. Cheese
 
-| Cheese | |
+| Cheese (Static) | |
 | --- | --- |
 | Description | A slice of cheese (burger topping) |
 | Format | 3D Model |
-| Comments | |
+| Comments | Varieties: American, swiss, pepper jack |
 
 ### 4. Lettuce
 
-| Lettuce | |
+| Lettuce (Static) | |
 | --- | --- |
 | Description | Lettuce used as a burger topping. |
 | Format | 3D Model |
@@ -87,11 +87,11 @@
 
 ### 5. Tomato
 
-| Tomato  | |
+| Tomato (Static) | |
 | --- | --- |
 | Description | Tomato slices (burger topping) |
 | Format | 3D Model |
-| Comments |  |
+| Comments | |
 
 ### 6. Onion
 
@@ -103,7 +103,7 @@
 
 ### 7. Pickle
 
-| Pickle  | |
+| Pickle (Static) | |
 | --- | --- |
 | Description | Pickle slices (burger topping) |
 | Format | 3D Model |
@@ -111,7 +111,7 @@
 
 ### 8. Bacon
 
-| Bacon | |
+| Bacon (Static) | |
 | --- | --- |
 | Description | Bacon (burger topping) |
 | Format | 3D Model |
@@ -119,7 +119,7 @@
 
 ### 9. Ketchup
 
-| Ketchup | |
+| Ketchup | (Animated) |
 | --- | --- |
 | Description | Ketchup used as a condiment on burgers. |
 | Format | 3D Model / Texture |
@@ -127,7 +127,7 @@
 
 ### 10. Mustard
 
-| Mustard  | |
+| Mustard | (Animated) |
 | --- | --- |
 | Description | Mustard used as a condiment. |
 | Format | 3D Model / Texture |
@@ -135,7 +135,7 @@
 
 ### 11. Mayonnaise
 
-| Mayonnaise | |
+| Mayonnaise | (Animated) |
 | --- | --- |
 | Description | Mayonnaise used as a condiment on burgers. |
 | Format | 3D Model / Texture |

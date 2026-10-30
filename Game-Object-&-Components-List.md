@@ -6,25 +6,25 @@
 |---|---|
 | **Description** | Will represent the player's character. |
 | **Tags** | Player |
-| **Required Components** | CharacterBody2D<br>AnimatedSprite2D<br>CollisionShape2D<br>Camera2D<br> |
+| **Required Components** | CharacterBody3D<br>CollisionShape3D<br>Camera3D<br> |
 | **Related Game Objects** |N/A |
 | **Parent** | Level |
-| **Children** | Enemy |
-| **Associations** | EnemyRat<br>PowerUp<br>Obstacle<br>Level Manager<br> Health UI |
-| **Comments** | This player is used throughout the different levels. |
+| **Children** | |
+| **Associations** | |
+| **Comments** |  |
 
-## Enemy (prefab)
+## Food Truck
 
-| **Enemy** | |
+| **food truck environment** | |
 |---|---|
-| **Description** | Will represent an enemy that moves after the player and can attack the player. |
-| **Tags** | Enemy |
-| **Required Components** | CharacterBody2D<br>AnimatedSprite2D<br>CollisionShape2D |
-| **Related Game Objects** |N/A |
-| **Parent** | Player |
-| **Children** |N/A |
+| **Description** | main environment where player prepares food. must be an enclosed space with walls, floor, a main waindow, and etc |
+| **Tags** | Environment|
+| **Required Components** |Node3D <br> MeshInstance3D<br>StaticBody3D<br>CollisionShape3D |
+| **Related Game Objects** |Grill <br> preparation counter <br> trash can |
+| **Parent** | level|
+| **Children** | Grill <br> preparation counter <br> trash can|
 | **Associations** | Player |
-| **Comments** | Enemies move after the player moves. They can do an attack that damages the player. |
+| **Comments** ||
 
 ## PowerUp (prefab)
 

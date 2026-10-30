@@ -58,7 +58,7 @@
 |---|---|
 | **Description** | Container representing an ingredient category available at the preparation counter. |
 | **Tags** | Interactable<br>IngredientContainer |
-| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D<br>IngredientSelection |
+| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D|
 | **Related Game Objects** | Ingredient |
 | **Parent** | Preparation Counter |
 | **Children** | N/A |
@@ -71,7 +71,7 @@
 |---|---|
 | **Description** | Food item used to assemble a burger. |
 | **Tags** | Ingredient<br>Draggable |
-| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D<br>IngredientData<br>DragAndDrop |
+| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D|
 | **Related Game Objects** | Burger Patty |
 | **Parent** | Level while being dragged; Burger Assembly Space after placement |
 | **Children** | N/A |
@@ -82,7 +82,7 @@
 |---|---|
 | **Description** | patty to be cooked on the grill |
 | **Tags** | Ingredient<br>Draggable<br>Cookable |
-| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D<br>IngredientData<br>DragAndDrop<br>CookingState |
+| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D |
 | **Related Game Objects** | Ingredient |
 | **Parent** | Level while being dragged; Grill Slot or Burger Assembly Space after placement |
 | **Children** | N/A |
@@ -95,7 +95,7 @@
 |---|---|
 | **Description** | Holds a completed burger and submits it for grading. |
 | **Tags** | ServingTray<br>DropZone |
-| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D<br>SubmitBurger |
+| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D<br> |
 | **Related Game Objects** | Burger Assembly Space |
 | **Parent** | Preparation Counter |
 | **Children** | Submitted Burger while on the tray |
@@ -108,7 +108,7 @@
 |---|---|
 | **Description** |discards unwanted ingredients |
 | **Tags** | Interactable<br>Trash<br>DropZone |
-| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D<br>DiscardItem |
+| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D |
 | **Related Game Objects** | Ingredient<br>Burger Patty<br>Burger Assembly Space |
 | **Parent** | Food Truck Interior |
 | **Children** | N/A |
@@ -121,7 +121,7 @@
 |---|---|
 | **Description** | represents tool used in the grill to flip the burgers |
 | **Tags** | Tool |
-| **Required Components** | Node3D<br>MeshInstance3D<br>SpatulaInteraction if directly controlled |
+| **Required Components** | Node3D<br>MeshInstance3D |
 | **Related Game Objects** | Burger Patty |
 | **Parent** | Grill |
 | **Children** | N/A |

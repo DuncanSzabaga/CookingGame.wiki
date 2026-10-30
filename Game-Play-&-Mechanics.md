@@ -3,10 +3,10 @@
 <table>
   <tr>
     <td align="center">
-      <img width="377" height="213" alt="Player Controls" src="https://github.com/user-attachments/assets/f4cf1302-7198-4f51-91ac-4f7466dcba29" />
+      <img width="565" height="319" alt="Player Controls" src="https://github.com/user-attachments/assets/df6813d3-dc8f-4a8f-acda-d4f88c2c781b" />
     </td>
     <td align="center">
-      <img width="376" height="213" alt="Player Movement" src="https://github.com/user-attachments/assets/4f59c435-5a12-4f5e-8c52-cdf0b33bdb65" />
+      <img width="565" height="319" alt="Untitled presentation " src="https://github.com/user-attachments/assets/83ef9bd4-f91c-4f49-bb13-d9693d857e49" />
     </td>
   </tr>
   <tr>
@@ -15,7 +15,7 @@
   </tr>
 </table>
 
-The player moves the rat in four directions using the a, w, s, and d keys (figure 1.1). The player is able to attack in any direction they face (figure 1.2). 
+The player moves in four directions using the a, w, s, and d keys (figure 1.1). Multiple direction keys can be pressed at the same time to move the player diagonally. While creating the burger, right click on an item and drag it with the mouse to move it. (figure 1.2). 
 
 <p align="center">
   <img width="600" alt="Player and enemy attack" src="https://github.com/user-attachments/assets/8bd7c790-6de4-4d10-ac7f-d788ae4d2b87" />

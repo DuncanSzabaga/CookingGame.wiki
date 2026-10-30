@@ -185,53 +185,6 @@
 
 # Components List
 
-## Node2D
-
-| **Node2D** |  |
-|---|---|
-| **Description** | A 2D game object, inherited by all 2D-related nodes.|
-| **Requires** | N/A |
-| **Comments** | Provided by Godot. Base node for all objects. |
-
-## CharacterBody2D
-
-| **CharacterBody2D** |  |
-|---|---|
-| **Description** | A 2D physics body specialized for characters moved by script.|
-| **Requires** | Node2D |
-| **Comments** | Provided by Godot. Used for all objects visible in levels. |
-
-## CollisionShape2D
-
-| **CollisionShape2D** |  |
-|---|---|
-| **Description** | A node that provides a Shape2D to a CollisionObject2D parent..|
-| **Requires** | Node2D |
-| **Comments** | Provided by Godot. Used for all objects visible in levels. |
-
-## Sprite2D
-
-| **Sprite2D** |  |
-|---|---|
-| **Description** | General-purpose sprite node.|
-| **Requires** | Node2D |
-| **Comments** | Provided by Godot. Used for all stationary objects. |
-
-## AnimatedSprite2D
-
-| **AnimatedSprite2D** |  |
-|---|---|
-| **Description** | Sprite node that contains multiple textures as frames to play for animation.|
-| **Requires** | Node2D |
-| **Comments** | Provided by Godot. Used for all moving objects. |
-
-## Camera2D
-
-| **Camera2D** |  |
-|---|---|
-| **Description** | Camera node for 2D scenes.|
-| **Requires** | Node2D |
-| **Comments** | Provided by Godot. Attached to the player. |
 
 ## AudioStreamPlayer2D
 
@@ -289,13 +242,7 @@
 | **Requires** | CharacterBody2D Script |
 | **Comments** | Used for both movement direction and attack direction. Utilizes Godot's native input map. |
 
-## ReadyAttack
 
-| **ReadyAttack** |  |
-|---|---|
-| **Description** | Turns the player's next input direction into an attack.|
-| **Requires** | CharacterBody2D Script |
-| **Comments** | Counts as an action for enemies. Utilizes Godot's native input map. |
 
 ## PlayerMovement
 
@@ -305,109 +252,7 @@
 | **Requires** | InputDirectional |
 | **Comments** | Plays the Player sprite's walking animation. |
 
-## Attack
 
-| **Attack** |  |
-|---|---|
-| **Description** | Attacks in the direction the player pressed. |
-| **Requires** | InputDirectional |
-| **Comments** | Counts as an action for enemies. |
-
-## TakeDamage
-
-| **TakeDamage** |  |
-|---|---|
-| **Description** | Updates the player's health count. |
-| **Requires** | CharacterBody2D Script<br>Health |
-| **Comments** | Player loses at 0 health. |
-
-## PowerUpState
-
-| **PowerUpState** |  |
-|---|---|
-| **Description** | Used to track the player's current power up status |
-| **Requires** | CharacterBody2D Script<br>PowerUp |
-| **Comments** | Player only holds one power up at a time. |
-
-## DistanceToPlayer
-
-| **DistanceToPlayer** |  |
-|---|---|
-| **Description** | Checks if the player is within a certain tile radius. |
-| **Requires** | Player<br>CharacterBody2D Script<br>Location |
-| **Comments** | Moves towards player if they are close enough. |
-
-## EnemyMovement
-
-| **EnemyMovement** |  |
-|---|---|
-| **Description** | Move the enemy to a new tile, or turn to face a different tile. |
-| **Requires** | DistanceToPlayer |
-| **Comments** | Enemy follows the player if in range. |
-
-## DamagePlayer
-
-| **DamagePlayer** |  |
-|---|---|
-| **Description** | Decrease the players health if collision occurs. |
-| **Requires** | EnemyMovement<br>Player |
-| **Comments** | Player health is decreased. |
-
-## EnemyDamage
-
-| **EnemyDamage** |  |
-|---|---|
-| **Description** | Decrease enemy health by some amount. |
-| **Requires** | Health<br>Player<br>CharacterBody2D Script |
-| **Comments** | Kill the enemy if their health is gone. |
-
-## ProjectileMovement
-
-| **ProjectileMovement** |  |
-|---|---|
-| **Description** | Move the projectile to a new tile. |
-| **Requires** | Player<br>Location<br>CharacterBody2D Script|
-| **Comments** | Projectiles follow a set path no matter what. |
-
-## ProjectileCollision
-
-| **ProjectileCollision** |  |
-|---|---|
-| **Description** | Hurt the player if they collide with the projectile. |
-| **Requires** | Player<br>ProjectileMovement |
-| **Comments** | Player health is decreased. |
-
-## Activation
-
-| **Activation** |  |
-|---|---|
-| **Description** | Activates the projectile. |
-| **Requires** | Trigger<br>CharacterBody2D Script |
-| **Comments** | Activates after number of player actions or after player moves to a specific tile. |
-
-## Interaction
-
-| **Interaction** |  |
-|---|---|
-| **Description** | Activates when the player interacts with the obstacle. |
-| **Requires** | Player<br>Effect<br>CharacterBody2D Script |
-| **Comments** | Effect varies based on the obstacle. |
-
-## CollectPowerUp
-
-| **CollectPowerUp** |  |
-|---|---|
-| **Description** | Collect the power up when the player collides with it. |
-| **Requires** | Player<br>Effect<br>Name<br>CharacterBody2D Script |
-| **Comments** | Power up will disappear after being grabbed. |
-
-## HeartDisplay
-
-| **HeartDisplay** |  |
-|---|---|
-| **Description** | Displays the player's remaining health points. |
-| **Requires** | Player |
-| **Comments** | Player's max health won't increase. |
 
 ## HandleWin
 

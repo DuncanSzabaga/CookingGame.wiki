@@ -52,31 +52,120 @@
 | **Associations** | Player |
 | **Comments** | |
 
-## Obstacle (prefab)
+## Ingredient Container — Reusable Scene
 
-| **Obstacle** | |
+| **Ingredient Container** | |
 |---|---|
-| **Description** | Obstacles in the levels that can be interacted with by the player. |
-| **Tags** | Obstacle |
-| **Required Components** | CharacterBody2D<br>CollisionShape2D<br>Sprite2D |
-| **Related Game Objects** |N/A |
+| **Description** | Container representing an ingredient category available at the preparation counter. |
+| **Tags** | Interactable<br>IngredientContainer |
+| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D<br>IngredientSelection |
+| **Related Game Objects** | Ingredient |
+| **Parent** | Preparation Counter |
+| **Children** | N/A |
+| **Associations** | Player<br>Game UI<br>Level Manager |
+| **Comments** |  |
+
+## Ingredient — Reusable Scene
+
+| **Ingredient** | |
+|---|---|
+| **Description** | Food item used to assemble a burger. |
+| **Tags** | Ingredient<br>Draggable |
+| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D<br>IngredientData<br>DragAndDrop |
+| **Related Game Objects** | Burger Patty |
+| **Parent** | Level while being dragged; Burger Assembly Space after placement |
+| **Children** | N/A |
+| **Associations** | Ingredient Container<br>Preparation Counter<br>Serving Tray<br>Trash Can |
+| **Comments** |  |
+
+| **Burger Patty** | |
+|---|---|
+| **Description** | patty to be cooked on the grill |
+| **Tags** | Ingredient<br>Draggable<br>Cookable |
+| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D<br>IngredientData<br>DragAndDrop<br>CookingState |
+| **Related Game Objects** | Ingredient |
+| **Parent** | Level while being dragged; Grill Slot or Burger Assembly Space after placement |
+| **Children** | N/A |
+| **Associations** | Grill<br>Grill Slot<br>Preparation Counter<br>Serving Tray<br>Trash Can |
+| **Comments** | should store the cooking state, each one should be assigned a point, maybe 0 for raw, 1 for burnt and over cooked, 2 for almost right, 3 for perfect. This should be accounted for when grading. aka a perfect burger would be the each ingredients perfect points added up |
+
+## Plate / Serving Tray
+
+| **Plate / Serving Tray** | |
+|---|---|
+| **Description** | Holds a completed burger and submits it for grading. |
+| **Tags** | ServingTray<br>DropZone |
+| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D<br>SubmitBurger |
+| **Related Game Objects** | Burger Assembly Space |
+| **Parent** | Preparation Counter |
+| **Children** | Submitted Burger while on the tray |
+| **Associations** | Level Manager<br>Game UI |
+| **Comments** | |
+
+## Trash Can
+
+| **Trash Can** | |
+|---|---|
+| **Description** |discards unwanted ingredients |
+| **Tags** | Interactable<br>Trash<br>DropZone |
+| **Required Components** | Node3D<br>MeshInstance3D<br>Area3D<br>CollisionShape3D<br>DiscardItem |
+| **Related Game Objects** | Ingredient<br>Burger Patty<br>Burger Assembly Space |
+| **Parent** | Food Truck Interior |
+| **Children** | N/A |
+| **Associations** | Player<br>Audio Manager |
+| **Comments** | Ex: if player is unhappy with the complete burger, or poorly cooked patty they must trash it |
+
+## Spatula
+
+| **Spatula** | |
+|---|---|
+| **Description** | represents tool used in the grill to flip the burgers |
+| **Tags** | Tool |
+| **Required Components** | Node3D<br>MeshInstance3D<br>SpatulaInteraction if directly controlled |
+| **Related Game Objects** | Burger Patty |
+| **Parent** | Grill |
+| **Children** | N/A |
+| **Associations** | Player<br>Grill |
+| **Comments** ||
+
+## Station Controller
+
+| **Station Controller** | |
+|---|---|
+| **Description** | Manages entering and exiting the order, grill, and preparation stations. |
+| **Tags** | Manager |
+| **Required Components** | Node<br>StationController script |
+| **Related Game Objects** | N/A |
 | **Parent** | Level |
-| **Children** |N/A |
-| **Associations** | Player |
-| **Comments** | Obstacles may have different possible interactions. |
+| **Children** | N/A |
+| **Associations** | Player<br>Grill<br>Preparation Counter<br>Game UI |
+| **Comments** | Allows one active station at a time. Disables movement and switches to the station camera until the player exits. |
 
 ## Level Manager
 
 | **Level Manager** | |
 |---|---|
-| **Description** | Will manage the current level |
-| **Tags** | Level Manager |
-| **Required Components** | Node2D<br>TileMap<br>TileLayer<br>PhysicsLayer |
-| **Related Game Objects** |N/A |
-| **Parent** | Scene Manager |
-| **Children** | Player<br>Enemy Rat<br>Power-Up<br>Obstacle<br>Projectile |
-| **Associations** | Main Menu<br>Player |
-| **Comments** |winning, losing, pausing, and respawning. |
+| **Description** | Manages level setup, customer orders, timers, scoring, and outcomes. |
+| **Tags** | Manager |
+| **Required Components** | Node<br>Order Timers<br>LevelSetup<br>OrderManager<br>ScoreManager<br>HandleWin<br>HandleLose |
+| **Related Game Objects** | N/A |
+| **Parent** | Level |
+| **Children** | N/A |
+| **Associations** |Serving Tray<br>Game UI<br>Scene Manager<br>Audio Manager |
+| **Comments** | Tracks accuracy and completion time. Once all orders are resolved, compares the score with the level requirement. |
+
+## Game UI
+
+| **Game UI** | |
+|---|---|
+| **Description** | Displays information needed during gameplay. |
+| **Tags** | UI |
+| **Required Components** | CanvasLayer<br>Control<br>Label<br>Button<br>TextureRect<br>ProgressBar<br>UpdateHUD |
+| **Related Game Objects** | Pause Menu |
+| **Parent** | Level |
+| **Children** | Pause Menu |
+| **Associations** | Level Manager<br>Station Controller<br>Ingredient Containers<br>Audio Manager |
+| **Comments** | |
 
 ## Main Menu
 

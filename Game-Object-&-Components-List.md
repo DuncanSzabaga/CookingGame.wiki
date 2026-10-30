@@ -26,31 +26,31 @@
 | **Associations** | Player |
 | **Comments** ||
 
-## PowerUp (prefab)
+## Grill
 
-| **PowerUp** | |
+| **grill** | |
 |---|---|
-| **Description** | Collectible power up for the player. |
-| **Tags** | PowerUp |
-| **Required Components** | CharacterBody2D<br>Collision<br>Sprite2D |
-| **Related Game Objects** |N/A |
-| **Parent** | Level |
-| **Children** |N/A |
-| **Associations** | Player |
-| **Comments** | The player can collect the power up and use them for effects. |
+| **Description** | Station where player cooks burger|
+| **Tags** | station|
+| **Required Components** | Node3D,StaticBody3D, CollisionShape3D, Area3D, Camera3D, StationInteraction, GrillManager |
+| **Related Game Objects** |	Burger Patty, Spatula|
+| **Parent** | 	Food Truck Interior|
+| **Children** |Grill Slots |
+| **Associations** | Player, Station Controller|
+| **Comments** ||
 
-## Projectile (prefab)
+## preparation counter
 
-| **Projectile** | |
+| **Preparation Counter** | |
 |---|---|
-| **Description** | Projectile that will go in a set path and activates once stepped on a certain tile or after a certain number of steps. |
-| **Tags** | Projectile |
-| **Required Components** | CharacterBody2D<br>CollisionShape2D<br>Sprite2D |
+| **Description** | Station where the player assembles burgers.|
+| **Tags** | Station|
+| **Required Components** |Node3D, StaticBody3D, CollisionShape3D, Area3D, Camera3D, StationInteraction, PrepManager |
 | **Related Game Objects** |N/A |
-| **Parent** | Level |
-| **Children** |N/A |
+| **Parent** | 	Food Truck Interior|
+| **Children** | |
 | **Associations** | Player |
-| **Comments** | Damages the player on collision. |
+| **Comments** | |
 
 ## Obstacle (prefab)
 

@@ -2,7 +2,7 @@
 Food Truck Frenzy
 </h1>
 
-<img width="1232" height="706" alt="Capsule Art" src="https://github.com/user-attachments/assets/add5bb86-a5dc-4801-bbe9-5276e49d7a8c" />
+<img width="887" height="508" alt="Capsule Art" src="https://github.com/user-attachments/assets/add5bb86-a5dc-4801-bbe9-5276e49d7a8c" />
 
 Food Truck Frenzy Capsule Art
 </p>

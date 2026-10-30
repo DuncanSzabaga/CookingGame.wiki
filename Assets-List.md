@@ -1,6 +1,6 @@
 # Visual Assets
 
-### 
+### Food Truck Interior
 
 | Food Truck Interior | |
 | --- | --- |
@@ -16,6 +16,15 @@
 | Format | 3D Model |
 | Comments |  |
 
+### Grill
+
+| Grill | |
+| --- | --- |
+| Description | Area where player cooks the burger patties |
+| Format | 3D Model |
+| Comments |  |
+| Concept Art | <img width="316" height="316" alt="grill" src="https://github.com/user-attachments/assets/2ee5fb3b-ec1a-433d-b114-cff92b24df12" /> |
+
 ### Trash Can
 
 | Trash Can | |
@@ -24,7 +33,7 @@
 | Format | 3D Model |
 | Comments | Should be interactable if the player can throw away completed burgers. |
 
-Ingredient Containers
+### Ingredient Containers
 
 | Ingredient Containers | |
 | --- | --- |
@@ -32,6 +41,14 @@ Ingredient Containers
 | Format | 3D Model |
 | Comments | |
 
+### Spatula
+
+| Spatula | |
+| --- | --- |
+| Description | Tool used by player to flip and assemble the burgers. |
+| Format | 3D Model |
+| Comments | |
+| Concept Art | <img width="316" height="316" alt="spatula" src="https://github.com/user-attachments/assets/2df31c0f-b9e6-4062-87a7-22cb348a6bf1" /> |
 
 # Burger Ingredients
 
@@ -42,6 +59,7 @@ Ingredient Containers
 | Description | The top and bottom portions of the bun used to assemble burgers. |
 | Format | 3D Model |
 | Comments | |
+| Concept Art | <img width="316" height="316" alt="burger-bun" src="https://github.com/user-attachments/assets/3692f8ca-8580-4292-aa26-5efe16b53093" /> |
 
 ### 2. Burger Patty
 

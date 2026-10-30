@@ -17,28 +17,65 @@
 
 The player moves in four directions using the a, w, s, and d keys (figure 1.1). Multiple direction keys can be pressed at the same time to move the player diagonally. While creating the burger, right click on an item and drag it with the mouse to move it. (figure 1.2). 
 
+***
+
 <p align="center">
-  <img width="600" alt="Player and enemy attack" src="https://github.com/user-attachments/assets/8bd7c790-6de4-4d10-ac7f-d788ae4d2b87" />
+<img width="500" height="400" alt="Taking Orders" src="https://github.com/user-attachments/assets/18b74a6b-105d-4049-b715-8d034de8f507" />
 </p>
 
 <p align="center">
-  <strong>Figure 1.3.</strong> Player and enemy attack.
+  <strong>Figure 2.1.</strong> Taking an Order.
 </p>
 
-Enemies will patrol or move towards to rat if close by. The player can avoid enemies by trying to out maneuver them, or simply by attacking. 
+To take an order, navigate to the window and click on an order displayed on the computer screen. 
+
+***
 
 <p align="center">
-  <img width="600" alt="Map Overview" src="https://github.com/user-attachments/assets/70795530-ebc1-4a36-9d32-b990c1903798" />
+<img width="500" height="400" alt="Grill Example 1" src="https://github.com/user-attachments/assets/7b5cfe22-a4f7-4cde-86a0-4e67620e19dd" />
 </p>
 
 <p align="center">
-  <strong>Figure 1.4.</strong>Game overview.
+  <strong>Figure 3.1.</strong> Grilling.
 </p>
 
+To grill a burger, drag and drop your desired patties to one of the 4 grill stations.
 
-Power-ups around the maze will provide the player with boosts to their attack. 
-The player will have three hearts, and if hit by an enemy will lose one heart. Losing all hearts will result in a “game over” and will be reset to the beginning of the level.
+***
 
+<table>
+  <tr>
+    <td align="center">
+       <img width="500" height="400" alt="Prep example 1" src="https://github.com/user-attachments/assets/15d5dc4d-9216-4244-abf3-c18c9ddfb48f" />
+    </td>
+    <td align="center">
+      <img width="500" height="400" alt="Prep example 2" src="https://github.com/user-attachments/assets/d3c55830-f91d-49f6-96d4-48fac04b912c" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Figure 4.1.</strong> Prep Example 1.</td>
+    <td align="center"><strong>Figure 4.2.</strong> Prep Example 2.</td>
+  </tr>
+</table>
+
+The prep station is where you put the burger together. First, left click on the item you would like to use. In figure 4.1, we selected buns. Now the bun options are displayed at the top of the screen. Like the patties, drag and drop your desired bun to one of the 4 prep stations as seen in figure 4.2. Another example is shown below.
+
+<table>
+  <tr>
+    <td align="center">
+       <img width="500" height="400" alt="Untitled_Artwork-4" src="https://github.com/user-attachments/assets/11eaa3ee-bd6e-42a7-9b28-ce940d4bd519" />
+    </td>
+    <td align="center">
+      <img width="500" height="400" alt="Untitled_Artwork-5" src="https://github.com/user-attachments/assets/eb325996-6ccf-4d52-b73b-1c5fc360b856" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Figure 4.3.</strong> Prep Example 3.</td>
+    <td align="center"><strong>Figure 4.4.</strong> Prep Example 4.</td>
+  </tr>
+</table>
+
+***
 
 ### Rules
 The player controls one rat and begins each room with three health points. The rat loses one health point when it gets hit by an enemy, objects flying towards them, or any other damaging obstacles. When the rat loses all health points, it respawns at the beginning of the current room with full health, and the player is free to try again. 

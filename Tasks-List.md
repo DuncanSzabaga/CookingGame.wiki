@@ -2,8 +2,8 @@
 
 | Week | Team Tasks | Programming Tasks | Art Tasks | Testing ToDo |
 |---|---|---|---|---|
-| 10/30 | <ul><li>Get written proposal submitted</li></ul> | <ul><li>Set up Godot project</li><li>Set up player input controls</li></ul> | <ul><li>N/A</li></ul> | <ul><li>N/A</li></ul> |
-| 10/31 - 11/06 | <ul><li>Progress report 1</li></ul> | <ul><li>Make small environment used as player workspace</li></ul> | <ul><li>Finalize temporary objects used</li></ul> | <ul><li>Test implementation of Blender objects</li></ul> |
-| 11/07 - 11/13 | <ul><li>Progress report 2</li></ul> | <ul><li>Player and ingredient interaction</li></ul> | <ul><li>Figure out blender</li><li>Finalize Capsule Art</li><li>Create Start Screen</li></ul> |  |
-| 11/14 - 11/20 | <ul><li>Proof of concept</li></ul> |  | <ul><li>Create Final Prep area and Grill area</li><li>Finish any custom ingredients</li></ul> |  |
-| 11/21 - 12/11 | <ul><li>Final sprint</li></ul> |  | <ul><li>Make sure all screens are done</li></ul> |  |
+| 10/30 | <ul><li>Submit 3D Game Proposal</li></ul> | <ul><li>Set up Godot project</li></ul> | <ul><li>Concept Art - Abbey</li> | <ul><li>N/A</li></ul> |
+| 10/31 - 11/06 | <ul><li>Progress report 1</li></ul> | <ul><li>Set up player input controls for moving and interacting</li><li>Make small environment used as player workspace</li><li>Get camera system implemented</li><li>Add food objects</li></ul> | <ul><li>Food models - Abbey</li><li>Customer sprites - Abbey</li><li>Kitchen models - Lucille</li><li>Level music - Duncan</li><li>Menu music - Duncan</li></ul> | <ul><li>Test implementation of Blender objects</li><li>Test player inputs</li></ul> |
+| 11/07 - 11/13 | <ul><li>Progress report 2</li></ul> | <ul><li>Add customer order system</li><li>Create and implement Meal class</li><li>Get kitchen stations working</li></ul> | <ul><li>Finalize Capsule Art - Abbey</li><li>Start Screen - Abbey</li><li>Settings screen - Lucille</li><li>General SFX - Duncan</li></ul> | <ul><li>Test customer order system</li><li>Test game settings</li><li>Test kitchen stations</li></ul> |
+| 11/14 - 11/20 | <ul><li>Proof of concept</li></ul> | <ul><li>Add day and timer systems</li><li>Implement player money and ratings stats</li><li>Add player progress saving</li></ul> | <ul><li>Remaining food models - Abbey</li><li>Remaining SFX - Duncan</li><li>Win music - Duncan</li><li>Lose music - Duncan</li></ul> | <ul><li>Test timer system</li><li>Test player stats and progress saving</li></ul> |
+| 11/21 - 12/11 | <ul><li>Final sprint</li></ul> | <ul><li>Add drink and sides unlocks</li></ul> | <ul><li>Finalize all 2D assets</li><li>Finalize all 3D assets</li><li>Finalize all Music assets</li><li>Finalize all SFX assets</li></ul> | <ul><li>Test unlock system</li></ul> |

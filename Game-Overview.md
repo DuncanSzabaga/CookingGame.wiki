@@ -13,6 +13,6 @@ Some related games include:
 2. Overcooked
 3. Good Pizza Great Pizza
 
-| <img height="700" alt="image" src="https://github.com/user-attachments/assets/67ade302-b0b9-405a-a6a9-a867a4575460" /> | <img alt="image" src="https://github.com/user-attachments/assets/ad3c0c8b-8e93-4eb4-909a-ada91194f057" /> | <img alt="image" src="https://github.com/user-attachments/assets/c2538943-edb3-4140-bf52-59e943237ee4" /> |
+| <img width="700" alt="image" src="https://github.com/user-attachments/assets/67ade302-b0b9-405a-a6a9-a867a4575460" /> | <img alt="image" src="https://github.com/user-attachments/assets/ad3c0c8b-8e93-4eb4-909a-ada91194f057" /> | <img alt="image" src="https://github.com/user-attachments/assets/c2538943-edb3-4140-bf52-59e943237ee4" /> |
 |:---:|:---:|:---:|
 | Papa's Burgeria | Overcooked | Good Pizza Great Pizza |

@@ -263,7 +263,7 @@
 | **Timer** | |
 |---|---|
 | **Description** | used to signal how much time player has in game. |
-| **Requires** ||
+| **Requires** |duration|
 | **Comments** |  |
 
 ## CanvasLayer
@@ -273,4 +273,102 @@
 | **Description** | Places 2D interface elements on a separate canvas layer. |
 | **Requires** | UI child nodes to display content |
 | **Comments** ||
+
+## Control
+
+| **Control** | |
+|---|---|
+| **Description** | Base node for user interface elements and layouts. |
+| **Requires** | N/A |
+| **Comments** | |
+
+## Label
+
+| **Label** | |
+|---|---|
+| **Description** | Displays text in the interface. |
+| **Requires** | Text to display |
+| **Comments** | |
+
+## Button
+
+| **Button** | |
+|---|---|
+| **Description** | Clickable button that triggers an action |
+| **Requires** | Signal connection inside the script that connects it |
+| **Comments** | |
+
+## TextureRect
+
+| **TextureRect** | |
+|---|---|
+| **Description** | Displays an image  |
+| **Requires** | Texture resource |
+| **Comments** |  |
+
+## AudioStreamPlayer
+
+| **AudioStreamPlayer** | |
+|---|---|
+| **Description** | Plays audio|
+| **Requires** | Audio stream resource |
+| **Comments** | |
+
+# Custom Components
+
+## LevelSetup
+
+| **LevelSetup** | |
+|---|---|
+| **Description** | Configures the orders, available ingredients, and score requirement for the current level. |
+| **Requires** | Level configuration data<br>Level Manager |
+| **Comments** | |
+
+## PlayerMovement
+
+| **PlayerMovement** | |
+|---|---|
+| **Description** | Reads WASD or arrows input and moves the player |
+| **Requires** | CharacterBody3D<br>Input Map actions<br>Station Controller |
+| **Comments** |  |
+
+## PlayerInteraction
+
+| **PlayerInteraction** | |
+|---|---|
+| **Description** | Detects the object or station selected by the player and requests an interaction. |
+| **Requires** | Input handling<br>Object picking detection |
+| **Comments** |  |
+
+## StationInteraction
+
+| **StationInteraction** | |
+|---|---|
+| **Description** |gets station and actions with it |
+| **Requires** | Interactable station<br>Station Controller |
+| **Comments** ||
+
+## StationController
+
+| **StationController** | |
+|---|---|
+| **Description** | Tracks the station and manages it. |
+| **Requires** | Player<br>Station cameras<br>Station interface references |
+| **Comments** | |
+
+## OrderSelection
+
+| **OrderSelection** | |
+|---|---|
+| **Description** | Displays available customer orders  |
+| **Requires** | Order selection UI |
+| **Comments** |  |
+
+## OrderManager
+
+| **OrderManager** | |
+|---|---|
+| **Description** | Stores order requirements and tracks active, completed, and expired orders. |
+| **Requires** | Order data<br>Timer for each active order |
+| **Comments** | |
 

@@ -372,3 +372,171 @@
 | **Requires** | Order data<br>Timer for each active order |
 | **Comments** | |
 
+## IngredientSelection
+
+| **IngredientSelection** | |
+|---|---|
+| **Description** | Displays ingredient options and makes the selected ingredient available for placement. |
+| **Requires** | Ingredient Container<br>Ingredient UI<br>Available ingredient data |
+| **Comments** | |
+
+## IngredientData
+
+| **IngredientData** | |
+|---|---|
+| **Description** | Stores an ingredient's identity and properties. |
+| **Requires** | Ingredient type or identifier |
+| **Comments** |points assigned to different state. |
+
+## DragAndDrop
+
+| **DragAndDrop** | |
+|---|---|
+| **Description** | Lets the player right-click and drag food, then place it in a valid location. |
+| **Requires** | Input handling<br>Camera3D<br>Selectable ingredient<br>Drop zone detection |
+| **Comments** | |
+
+## GrillManager
+
+| **GrillManager** | |
+|---|---|
+| **Description** | Tracks the grill  |
+| **Requires** | Grill Slot references |
+| **Comments** |  |
+
+## CookPatty
+
+| **CookPatty** | |
+|---|---|
+| **Description** | Starts cooking a patty placed in a grill slot and updates its cooking progress. |
+| **Requires** | Grill Slot<br>Timer<br>Burger Patty |
+| **Comments** ||
+
+## CookingState
+
+| **CookingState** | |
+|---|---|
+| **Description** | Stores whether a patty is raw, cooking, cooked, burnt |
+| **Requires** | Burger Patty<br>Cooking progress data |
+| **Comments** |  |
+
+## PrepManager
+
+| **PrepManager** | |
+|---|---|
+| **Description** | Tracks the burger preparation spaces. |
+| **Requires** | Burger Assembly Space references |
+| **Comments** | |
+
+## BurgerAssembly
+
+| **BurgerAssembly** | |
+|---|---|
+| **Description** | Records the ingredients in a burger and positions them in a stack. |
+| **Requires** | IngredientData<br>Placement positions |
+| **Comments** |  |
+
+## SubmitBurger
+
+| **SubmitBurger** | |
+|---|---|
+| **Description** | Submits the burger on the serving tray for grading against a selected order. |
+| **Requires** | Serving Tray<br>BurgerAssembly data<br>OrderManager<br>ScoreManager |
+| **Comments** |  |
+
+## ScoreManager
+
+| **ScoreManager** | |
+|---|---|
+| **Description** | Calculates points based on order accuracy  |
+| **Requires** | Order requirements<br>Submitted burger data |
+| **Comments** |  |
+
+## DiscardItem
+
+| **DiscardItem** | |
+|---|---|
+| **Description** | remove burger placed in the trash. |
+| **Requires** | Trash detection area<br>Discarded item reference |
+| **Comments** |  |
+
+
+## UpdateHUD
+
+| **UpdateHUD** | |
+|---|---|
+| **Description** | Refreshes the orders, remaining time, and score. |
+| **Requires** | Game UI<br>OrderManager<br>ScoreManager |
+| **Comments** |  |
+
+## HandleWin
+
+| **HandleWin** | |
+|---|---|
+| **Description** | Handles level completion. |
+| **Requires** | Order progress<br>Final score<br>Level score requirement<br>Scene Manager |
+| **Comments** | Shows the win screen and makes the next level available when applicable. |
+
+## HandleLose
+
+| **HandleLose** | |
+|---|---|
+| **Description** | Handles level failure. |
+| **Requires** | Level completion state<br>Final score<br>Level score requirement<br>Scene Manager |
+| **Comments** | Shows the game over screen when the level ends below the required score. |
+
+## PauseGame
+
+| **PauseGame** | |
+|---|---|
+| **Description** | Pauses and resumes gameplay. |
+| **Requires** | Pause Menu<br>Input handling |
+| **Comments** | Gameplay and order timers pause together. Pause menu controls remain usable. |
+
+## SettingsController
+
+| **SettingsController** | |
+|---|---|
+| **Description** | Applies and saves settings selected by the player. |
+| **Requires** | Settings UI<br>Audio settings |
+| **Comments** | Controls music and sound effect volume. |
+
+## MenuNavigation
+
+| **MenuNavigation** | |
+|---|---|
+| **Description** | menu button selections. |
+| **Requires** | Button signals<br>Scene Manager |
+| **Comments** | Handles start, settings, retry, continue, return to menu, and quit actions  |
+
+## ChangeScene
+
+| **ChangeScene** | |
+|---|---|
+| **Description** | Loads the requested scene |
+| **Requires** |scene path |
+| **Comments** |  |
+
+## ResultsDisplay
+
+| **ResultsDisplay** | |
+|---|---|
+| **Description** | Displays the final score and whether the level was completed successfully. |
+| **Requires** | Results UI<br>Final level result |
+| **Comments** |  |
+
+## MusicPlayback
+
+| **MusicPlayback** | |
+|---|---|
+| **Description** | Selects and plays music state. |
+| **Requires** | AudioStreamPlayer<br>Music resources |
+| **Comments** |  |
+
+## SoundEffects
+
+| **SoundEffects** | |
+|---|---|
+| **Description** | Plays sound effects in response to gameplay events. |
+| **Requires** | Audio players<br>Sound effect resources |
+| **Comments** |  |

@@ -11,7 +11,7 @@
 
 # Game Object & Component Diagram
 
-<img width="5560" alt="Blank diagram" src="https://github.com/user-attachments/assets/5f6956fa-9b24-4e7f-b69f-02784dd0deec" />
+<img width="4560" alt="Game Object & Component diagram" src="https://github.com/user-attachments/assets/2bf6299b-e5de-46f5-9789-3969d6f41ef4" />
 
 <p align="center">
   <strong>Figure 2.</strong> Game Object & Component diagram.

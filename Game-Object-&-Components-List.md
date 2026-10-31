@@ -186,102 +186,91 @@
 # Components List
 
 
-## AudioStreamPlayer2D
+## Node
 
-| **AnimatedSprite2D** |  |
+| **Node** | |
 |---|---|
-| **Description** | Plays positional sound in 2D space.|
-| **Requires** | Node2D |
-| **Comments** | Provided by Godot. Will play noises related to the player. |
-
-## TileMapLayer
-
-| **TileMapLayer** |  |
-|---|---|
-| **Description** | Node for 2D tile-based maps. |
-| **Requires** | Node2D |
-| **Comments** | Provided by Godot. Holds a TileSet. |
-
-## PhysicsLayer
-
-| **PhysicsLayer** |  |
-|---|---|
-| **Description** | Handles object collision with tiles. |
-| **Requires** | TileMapLayer |
-| **Comments** | Provided by Godot. Used for level walls and boundaries. |
-
-## CustomDataLayer
-
-| **CustomDataLayer** |  |
-|---|---|
-| **Description** | Assigns values to tiles. |
-| **Requires** | TileMapLayer |
-| **Comments** | Provided by Godot. Used to specify tile effects. |
-
-## Label
-
-| **Label** |  |
-|---|---|
-| **Description** | A control for displaying plain text.|
-| **Requires** | Node |
-| **Comments** | Provided by Godot. Used for main menu. |
-
-## Button
-
-| **Button** |  |
-|---|---|
-| **Description** | A themed button that can contain text and an icon.|
-| **Requires** | Node |
-| **Comments** | Provided by Godot. Used on main menu to navigate scenes. |
-
-## InputDirectional
-
-| **InputDirectional** |  |
-|---|---|
-| **Description** | Interprets which direction the player is inputting towards.|
-| **Requires** | CharacterBody2D Script |
-| **Comments** | Used for both movement direction and attack direction. Utilizes Godot's native input map. |
-
-
-
-## PlayerMovement
-
-| **PlayerMovement** |  |
-|---|---|
-| **Description** | Moves the player in the direction they pressed. |
-| **Requires** | InputDirectional |
-| **Comments** | Plays the Player sprite's walking animation. |
-
-
-
-## HandleWin
-
-| **HandleWin** |  |
-|---|---|
-| **Description** | Handles the scenario where the player beats the level. |
-| **Requires** | Script |
-| **Comments** | Used for moving to the next level or beating the game. |
-
-## HandleLose
-
-| **HandleLose** |  |
-|---|---|
-| **Description** | Handles the scenario where the player loses the level. |
-| **Requires** | Script |
-| **Comments** | Used for resetting the level. |
-
-## PauseGame
-
-| **PauseGame** |  |
-|---|---|
-| **Description** | Pauses the player's progress. |
-| **Requires** | Script |
-| **Comments** | Player should be able to pause the level at any time. |
-
-## Main Menu SceneManager
-
-| **Main Menu SceneManager** |  |
-|---|---|
-| **Description** | Will handle switching scenes on the main menu|
+| **Description** | Base node used to organize scenes and run scripts. |
 | **Requires** | N/A |
-| **Comments** | N/A |
+| **Comments** |  |
+
+## Node3D
+
+| **Node3D** | |
+|---|---|
+| **Description** | Base node for objects with a position, rotation, and scale in 3D space. |
+| **Requires** | N/A |
+| **Comments** |  |
+
+## CharacterBody3D
+
+| **CharacterBody3D** | |
+|---|---|
+| **Description** | Physics body designed for character |
+| **Requires** | CollisionShape3D for physical collision<br>Movement script |
+| **Comments** |  |
+
+## MeshInstance3D
+
+| **MeshInstance3D** | |
+|---|---|
+| **Description** | Displays a 3D mesh (defines an object's shape) |
+| **Requires** | Mesh resource |
+| **Comments** | |
+
+## StaticBody3D
+
+| **StaticBody3D** | |
+|---|---|
+| **Description** | Used for bodies that don't move and are static |
+| **Requires** | CollisionShape3D for physical collision |
+| **Comments** | could be used for the walls, floors and any other unmovables  |
+
+## CollisionShape3D
+
+| **CollisionShape3D** | |
+|---|---|
+| **Description** | Supplies a collision or detection shape to a physics body or Area3D. |
+| **Requires** | CollisionObject3D parent, such as CharacterBody3D, StaticBody3D|
+| **Comments** ||
+
+## Area3D
+
+| **Area3D** | |
+|---|---|
+| **Description** | Detects overlapping physics bodies or other areas |
+| **Requires** | CollisionShape3D |
+| **Comments** |  |
+
+## Camera3D
+
+| **Camera3D** | |
+|---|---|
+| **Description** | camera for the player |
+| **Requires** | N/A |
+| **Comments** |  |
+
+## Marker3D
+
+| **Marker3D** | |
+|---|---|
+| **Description** | Marks a position and orientation in 3D space. |
+| **Requires** | N/A |
+| **Comments** | |
+
+## Timer
+
+| **Timer** | |
+|---|---|
+| **Description** | used to signal how much time player has in game. |
+| **Requires** ||
+| **Comments** |  |
+
+## CanvasLayer
+
+| **CanvasLayer** | |
+|---|---|
+| **Description** | Places 2D interface elements on a separate canvas layer. |
+| **Requires** | UI child nodes to display content |
+| **Comments** ||
+

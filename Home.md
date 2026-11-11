@@ -3,7 +3,7 @@ Food Truck Frenzy
 </h1>
 
 <p align="center">
-<img width="1232" height="706" alt="food_truck_frenzy_title" src="https://github.com/user-attachments/assets/b1e095dc-43aa-4090-a10d-b8b87a89f8c1" />
+<img width="986" height="565" alt="food_truck_frenzy_title" src="https://github.com/user-attachments/assets/b1e095dc-43aa-4090-a10d-b8b87a89f8c1" />
 </p>
 
 <p align="center">

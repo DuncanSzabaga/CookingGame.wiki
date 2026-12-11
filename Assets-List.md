@@ -58,7 +58,7 @@
 | --- | --- |
 | Description | The top and bottom portions of the bun used to assemble burgers. |
 | Format | 3D Model |
-| Comments | Varieties: Plain, Seseme, Gluten-free. 3D model by [TenderMeatPatty](https://sketchfab.com/salvation188) |
+| Comments | Varieties: Plain, Seseme, Gluten-free. 3D model by [TenderMeatPopcicle](https://sketchfab.com/salvation188) |
 | Concept Art | <img width="316" height="316" alt="burger-bun" src="https://github.com/user-attachments/assets/3692f8ca-8580-4292-aa26-5efe16b53093" /> |
 
 ### 2. Burger Patty
@@ -67,7 +67,7 @@
 | --- | --- |
 | Description | The meat patty used in burgers. |
 | Format | 3D Model |
-| Comments | Varieties: Regular, vegan, chicken. Raw patty texture [Designed by Magnific](www.magnific.com). Patty model and cooked patty texture by [TenderMeatPatty](https://sketchfab.com/salvation188) |
+| Comments | Varieties: Regular, vegan, chicken. Raw patty texture [Designed by Magnific](www.magnific.com). Patty model and cooked patty texture by [TenderMeatPopcicle](https://sketchfab.com/salvation188) |
 
 ### 3. Cheese
 
@@ -75,7 +75,7 @@
 | --- | --- |
 | Description | A slice of cheese (burger topping) |
 | Format | 3D Model |
-| Comments | Varieties: American, swiss, pepper jack. 3D model by [TenderMeatPatty](https://sketchfab.com/salvation188) |
+| Comments | Varieties: American, swiss, pepper jack. 3D model by [TenderMeatPopcicle](https://sketchfab.com/salvation188) |
 
 ### 4. Lettuce
 
@@ -83,7 +83,7 @@
 | --- | --- |
 | Description | Lettuce used as a burger topping. |
 | Format | 3D Model |
-| Comments | 3D model by [TenderMeatPatty](https://sketchfab.com/salvation188) |
+| Comments | 3D model by [TenderMeatPopcicle](https://sketchfab.com/salvation188) |
 
 ### 5. Tomato
 
@@ -91,7 +91,7 @@
 | --- | --- |
 | Description | Tomato slices (burger topping) |
 | Format | 3D Model |
-| Comments | 3D model by [TenderMeatPatty](https://sketchfab.com/salvation188) |
+| Comments | 3D model by [TenderMeatPopcicle](https://sketchfab.com/salvation188) |
 
 ### 6. Onion
 
@@ -99,7 +99,7 @@
 | --- | --- |
 | Description | cut onions onion (burger topping) |
 | Format | 3D Model |
-| Comments | 3D model by [TenderMeatPatty](https://sketchfab.com/salvation188) |
+| Comments | 3D model by [TenderMeatPopcicle](https://sketchfab.com/salvation188) |
 
 ### 7. Pickle
 

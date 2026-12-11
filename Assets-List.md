@@ -31,7 +31,7 @@
 | --- | --- |
 | Description | Used to dispose of incorrect or unwanted burgers. |
 | Format | 3D Model |
-| Comments | Should be interactable if the player can throw away completed burgers. |
+| Comments | Should be interactable if the player can throw away completed burgers. [Trash Can model](https://skfb.ly/6Yz68) by Yury Misiyuk is licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/). |
 
 ### Ingredient Containers
 

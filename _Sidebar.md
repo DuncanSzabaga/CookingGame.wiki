@@ -7,3 +7,4 @@
 * [Game Object & Components List](https://github.com/DuncanSzabaga/CookingGame/wiki/Game-Object-&-Components-List)
 * [Assets List](https://github.com/DuncanSzabaga/CookingGame/wiki/Assets-List)
 * [Tasks List](https://github.com/DuncanSzabaga/CookingGame/wiki/Tasks-List)
+* [Credits](https://github.com/DuncanSzabaga/CookingGame/wiki/Credits)
